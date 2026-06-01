@@ -495,7 +495,7 @@ export default function Portfolio() {
               transition: "all 0.8s cubic-bezier(0.16,1,0.3,1) 0.1s"
             }}>
               <div style={{ fontSize: 32, marginBottom: 16 }}>🚀</div>
-              <h3 style={{ fontSize: 20, fontWeight: 700, marginBottom: 12, color: "#E8EAF0" }}>Hi, I'm Alex Johnson</h3>
+              <h3 style={{ fontSize: 20, fontWeight: 700, marginBottom: 12, color: "#E8EAF0" }}>Hi, I'm Sarmistha Panigrahi</h3>
               <p style={{ fontSize: 14.5, lineHeight: 1.8, color: "rgba(255,255,255,0.45)" }}>
                 A final-year Computer Science student and MERN Stack Developer with a passion for building beautiful, performant web applications. I specialize in creating full-stack solutions — from pixel-perfect UIs to scalable server architectures.
               </p>
@@ -515,10 +515,10 @@ export default function Portfolio() {
             }}>
               <div style={{ fontSize: 28, marginBottom: 12 }}>🎓</div>
               <div style={{ fontSize: 11, color: "#FF6B35", fontWeight: 600, letterSpacing: 1.5, textTransform: "uppercase", marginBottom: 8 }}>Education</div>
-              <div style={{ fontSize: 16, fontWeight: 700, color: "#E8EAF0", marginBottom: 4 }}>B.Tech Computer Science</div>
-              <div style={{ fontSize: 13, color: "rgba(255,255,255,0.4)" }}>VIT University • 2021–2025</div>
+              <div style={{ fontSize: 16, fontWeight: 700, color: "#E8EAF0", marginBottom: 4 }}>Master Computer Application</div>
+              <div style={{ fontSize: 13, color: "rgba(255,255,255,0.4)" }}>GITA Autonomous College • 2025–2027</div>
               <div style={{ marginTop: 16, padding: "8px 14px", background: "rgba(255,107,53,0.1)", borderRadius: 8, display: "inline-block" }}>
-                <span style={{ fontSize: 13, color: "#FF6B35", fontWeight: 600 }}>CGPA: 8.7 / 10</span>
+                <span style={{ fontSize: 13, color: "#FF6B35", fontWeight: 600 }}>SGPA: 9.88 / 10</span>
               </div>
             </div>
 
@@ -533,7 +533,7 @@ export default function Portfolio() {
             }}>
               <div style={{ fontSize: 28, marginBottom: 12 }}>📍</div>
               <div style={{ fontSize: 11, color: "#00D4AA", fontWeight: 600, letterSpacing: 1.5, textTransform: "uppercase", marginBottom: 8 }}>Location</div>
-              <div style={{ fontSize: 16, fontWeight: 700, color: "#E8EAF0" }}>Bangalore, India</div>
+              <div style={{ fontSize: 16, fontWeight: 700, color: "#E8EAF0" }}>Bhubaneswar, India</div>
               <div style={{ fontSize: 13, color: "rgba(255,255,255,0.4)", marginTop: 4 }}>Open to Remote & Relocation</div>
             </div>
 
@@ -566,7 +566,7 @@ export default function Portfolio() {
             }}>
               <div style={{ fontSize: 28, marginBottom: 12 }}>🌐</div>
               <div style={{ fontSize: 11, color: "#F59E0B", fontWeight: 600, letterSpacing: 1.5, textTransform: "uppercase", marginBottom: 8 }}>Languages</div>
-              <div style={{ fontSize: 14, color: "rgba(255,255,255,0.6)", lineHeight: 1.7 }}>English (Fluent)<br />Hindi (Native)</div>
+              <div style={{ fontSize: 14, color: "rgba(255,255,255,0.6)", lineHeight: 1.7 }}>English (Fluent)<br />Hindi (Fluent)<br />Odia (Native)</div>
             </div>
           </div>
         </div>
@@ -647,14 +647,20 @@ export default function Portfolio() {
                     transition: "all 0.3s",
                     borderLeft: `3px solid ${exp.accent}50`,
                   }}>
+
+                    {/* COMPANY DETAILS */}
+
                     <div style={{ display: "flex", justifyContent: "space-between", alignItems: "flex-start", marginBottom: 8, flexWrap: "wrap", gap: 8 }}>
                       <div>
                         <h3 style={{ fontSize: 17, fontWeight: 700, color: "#E8EAF0", marginBottom: 3 }}>{exp.role}</h3>
-                        <div style={{ fontSize: 13, color: exp.accent, fontWeight: 600 }}>{exp.company}</div>
+                        {/* <div style={{ fontSize: 13, color: exp.accent, fontWeight: 600 }}>{exp.company}</div> */}
                       </div>
-                      <span style={{ fontSize: 11, color: "rgba(255,255,255,0.3)", background: "rgba(255,255,255,0.05)", border: "1px solid rgba(255,255,255,0.08)", borderRadius: 99, padding: "4px 12px", fontFamily: "'Space Mono', monospace", whiteSpace: "nowrap" }}>
+                      
+                      {/* EXPERIENCE PERIOD */}
+
+                      {/* <span style={{ fontSize: 11, color: "rgba(255,255,255,0.3)", background: "rgba(255,255,255,0.05)", border: "1px solid rgba(255,255,255,0.08)", borderRadius: 99, padding: "4px 12px", fontFamily: "'Space Mono', monospace", whiteSpace: "nowrap" }}>
                         {exp.period}
-                      </span>
+                      </span> */}
                     </div>
                     <p style={{ fontSize: 13.5, lineHeight: 1.7, color: "rgba(255,255,255,0.45)", marginBottom: 16 }}>{exp.desc}</p>
                     <div style={{ display: "flex", flexWrap: "wrap", gap: 6 }}>
@@ -715,10 +721,10 @@ export default function Portfolio() {
             {/* Info panel */}
             <div style={{ display: "flex", flexDirection: "column", gap: 16 }}>
               {[
-                { icon: "📧", label: "Email", val: "alex.johnson@gmail.com", color: "#FF6B35" },
-                { icon: "💼", label: "LinkedIn", val: "linkedin.com/in/alexjohnson", color: "#0A66C2" },
-                { icon: "⌥", label: "GitHub", val: "github.com/alexjohnson", color: "#E8EAF0" },
-                { icon: "🐦", label: "Twitter", val: "@alexjohnson_dev", color: "#1DA1F2" },
+                { icon: "📧", label: "Email", val: "sarmisthap559@gmail.com", color: "#FF6B35" },
+                { icon: "💼", label: "LinkedIn", val: "linkedin.com/in/sarmistha-panigrahi", color: "#0A66C2" },
+                { icon: "⌥", label: "GitHub", val: "github.com/Dolly-2005", color: "#E8EAF0" },
+                // { icon: "🐦", label: "Twitter", val: "@alexjohnson_dev", color: "#1DA1F2" },
               ].map(item => (
                 <div key={item.label} style={{
                   background: "rgba(255,255,255,0.025)",
@@ -748,9 +754,9 @@ export default function Portfolio() {
       {/* FOOTER */}
       <footer style={{ borderTop: "1px solid rgba(255,255,255,0.06)", padding: "28px 8%", display: "flex", justifyContent: "space-between", alignItems: "center" }}>
         <div style={{ fontFamily: "'Space Mono', monospace", fontSize: 13 }}>
-          <span style={{ color: "#FF6B35" }}>{"<"}</span>
+          {/* <span style={{ color: "#FF6B35" }}>{"<"}</span>
           <span style={{ color: "rgba(255,255,255,0.6)" }}>Alex Dev</span>
-          <span style={{ color: "#FF6B35" }}>{"/ >"}</span>
+          <span style={{ color: "#FF6B35" }}>{"/ >"}</span> */}
         </div>
         <div style={{ fontSize: 12, color: "rgba(255,255,255,0.25)" }}>Crafted with ⚡ & React • {new Date().getFullYear()}</div>
       </footer>
